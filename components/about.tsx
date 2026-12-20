@@ -20,18 +20,25 @@ export default function About() {
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
         After graduating with a degree in{" "}
-        <span className="font-medium">Software Engineering</span>, I landed my dream role as a Software Engineer.{" "}
-        <span className="italic">My favorite part of programming</span> is the
-        problem-solving aspect. I love the
-        feeling of finally figuring out a solution to a problem. My core stack
-        is{" "}
         <span className="font-medium">
-          React, Node.js, MongoDB, C#, .NET and SQL
+          Information Technology, specializing in Software Engineering
         </span>
-        . I am also familiar with Java, Python and TypeScript. I am always looking to
-        learn new technologies. I am based in <span className="font-medium">Ontario, Canada </span> and currently looking for a{" "}
-        <span className="font-medium">full-time position</span> as a software
-        developer in <span className="font-medium">Canada/North America</span>.
+        , I started my career building web systems and ERP in Sri Lanka, then
+        moved to Canada and completed a postgraduate certificate in Computer
+        Software &amp; Database Development. Today I&apos;m a{" "}
+        <span className="font-medium">Full-Stack Software Engineer</span>{" "}
+        building internal systems for production tracking, service management,
+        forms and dashboards.{" "}
+        <span className="italic">My favorite part of programming</span> is the
+        problem-solving aspect. I love the feeling of finally figuring out a
+        solution to a problem. My core stack is{" "}
+        <span className="font-medium">
+          React, Next.js, C#, .NET and SQL Server
+        </span>
+        . I am also familiar with Node.js, MongoDB, Java, Python and
+        TypeScript, and I am always looking to learn new technologies. I am
+        based in <span className="font-medium">Canada</span> and open to new
+        opportunities across North America.
       </p>
 
       <p>

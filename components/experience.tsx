@@ -49,6 +49,13 @@ export default function Experience() {
               <p className="!mt-1 !font-normal text-gray-700 dark:text-white/75">
                 {item.description}
               </p>
+              {item.points.length > 0 && (
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-700 dark:text-white/75">
+                  {item.points.map((point, i) => (
+                    <li key={i}>{point}</li>
+                  ))}
+                </ul>
+              )}
             </VerticalTimelineElement>
           </React.Fragment>
         ))}
