@@ -10,8 +10,18 @@ import { Toaster } from "react-hot-toast";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Thamal | Personal Portfolio",
-  description: "Thamal is a full-stack developer with over 3 years of experience.",
+  metadataBase: new URL("https://thamal.ca"),
+  title: "Thamal Wijetunge | Full-Stack Software Engineer",
+  description:
+    "Thamal Wijetunge is a Full-Stack Software Engineer in Canada with 5+ years of experience building web applications with React, Next.js, C#, .NET and SQL.",
+  openGraph: {
+    title: "Thamal Wijetunge | Full-Stack Software Engineer",
+    description:
+      "Full-Stack Software Engineer with 5+ years of experience in React, Next.js, C#, .NET and SQL.",
+    url: "https://thamal.ca",
+    siteName: "Thamal Wijetunge",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

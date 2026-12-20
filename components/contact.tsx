@@ -7,6 +7,13 @@ import { useSectionInView } from "@/lib/hooks";
 import { sendEmail } from "@/actions/sendEmail";
 import SubmitBtn from "./submit-btn";
 import toast from "react-hot-toast";
+import Script from "next/script";
+
+declare global {
+  interface Window {
+    turnstile?: { reset: () => void };
+  }
+}
 
 export default function Contact() {
   const { ref } = useSectionInView("Contact");
@@ -44,6 +51,9 @@ export default function Contact() {
         action={async (formData) => {
           const { data, error } = await sendEmail(formData);
 
+          // Turnstile tokens are single-use, so always get a fresh one
+          window.turnstile?.reset();
+
           if (error) {
             toast.error(error);
             return;
@@ -67,8 +77,27 @@ export default function Contact() {
           required
           maxLength={5000}
         />
+        {/* Honeypot: hidden from people, bots tend to fill it in */}
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          className="absolute left-[-9999px] h-0 w-0 opacity-0"
+        />
+        {/* Cloudflare Turnstile widget (adds a cf-turnstile-response field) */}
+        <div
+          className="cf-turnstile mb-3 flex justify-center"
+          data-sitekey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY}
+          data-theme="auto"
+        ></div>
         <SubmitBtn />
       </form>
+      <Script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        strategy="afterInteractive"
+      />
     </motion.section>
   );
 }
