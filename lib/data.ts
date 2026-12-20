@@ -58,14 +58,15 @@ export const experiencesData = [
     icon: React.createElement(LuGraduationCap),
     date: "2023 - 2024",
   },
-  {
+    {
     title: "Software Engineer",
-    location: "DP Infotech (Pvt) Ltd. \u00b7 Colombo, SL",
+    location: "DP Infotech (Pvt) Ltd. · Colombo, SL",
     description:
       "Built and improved a water park's booking and management system and parts of an ERP system.",
     points: [
-      "Completed the Pearl Bay Water Park Management System with a booking and payment portal, improving performance by 25%.",
-      "Developed the ERP Management Accounts module across backend and frontend (C#, .NET Core, Oracle PL/SQL).",
+      "Completed the Pearl Bay Water Park Management System with a booking and payment portal, improved UI/UX and 25% better performance (React, Node.js, Redux, Express, MongoDB).",
+      "Developed the Management Accounts module of the ERP, designing both backend and frontend (C#, .NET Core, JavaScript, jQuery, Oracle PL/SQL).",
+      "Designed a scalable receipt generation system for Water Park ticket purchases with error handling (Node.js, Handlebars, MongoDB).",
       "Led training sessions on coding best practices, reducing team error rates by 20%.",
     ],
     icon: React.createElement(CgWorkAlt),
@@ -73,25 +74,29 @@ export const experiencesData = [
   },
   {
     title: "Associate Software Engineer",
-    location: "DP Infotech (Pvt) Ltd. \u00b7 Colombo, SL",
+    location: "DP Infotech (Pvt) Ltd. · Colombo, SL",
     description:
       "Built the core of the water park's management system and several modules of the ERP system.",
     points: [
-      "Built the ERP Imports module (35% more efficient than the legacy one) and the Workshop module (40% less user processing time).",
-      "Developed a scheduler to sync MongoDB and Oracle DB, improving system efficiency by 60%.",
-      "Implemented a shared SMS and email notification endpoint, improving customer engagement by 15%.",
+      "Designed and developed core modules of the Pearl Bay Water Park Management System across the full lifecycle: common frontend fields, helpers, auth filters, controllers and models (React, Node.js, Redux, Express, MongoDB, Azure).",
+      "Built the ERP Imports module, improving import process efficiency by 35% over the legacy module (C#, .NET Core, jQuery, Oracle PL/SQL).",
+      "Developed the ERP Workshop module, reducing user processing time by 40% (C#, .NET Core, jQuery, Oracle PL/SQL).",
+      "Created a shared helper/search module with lazy loading to improve performance and user experience (React, Node.js, Redux, MongoDB).",
+      "Built an attendance system for remote work check-ins (C#, .NET Core, jQuery, Oracle PL/SQL).",
+      "Developed a scheduler to sync data between MongoDB and Oracle DB, improving system efficiency by 60% (Node.js, MongoDB, Oracle PL/SQL).",
+      "Implemented a common SMS and email notification endpoint for customer transactions, improving customer engagement by 15% (Node.js, MongoDB).",
     ],
     icon: React.createElement(CgWorkAlt),
     date: "Oct 2020 - Aug 2022",
   },
   {
     title: "Trainee Software Engineer",
-    location: "DP Infotech (Pvt) Ltd. \u00b7 Colombo, SL",
+    location: "DP Infotech (Pvt) Ltd. · Colombo, SL",
     description:
       "Started as a trainee building and fixing parts of the ERP system.",
     points: [
-      "Implemented the Technical module in the ERP system.",
-      "Debugged and integrated legacy Visual Basic systems into the ERP.",
+      "Implemented the Technical module in the ERP system (C#, .NET Core, JavaScript, jQuery, Oracle PL/SQL).",
+      "Debugged and integrated legacy Visual Basic systems into the ERP, aligning them with business processes.",
     ],
     icon: React.createElement(CgWorkAlt),
     date: "Nov 2019 - Sep 2020",

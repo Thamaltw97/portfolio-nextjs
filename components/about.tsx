@@ -23,7 +23,7 @@ export default function About() {
         <span className="font-medium">
           Information Technology, specializing in Software Engineering
         </span>
-        , I started my career building ERP and web systems in Sri Lanka, then
+        , I started my career building web systems and ERP in Sri Lanka, then
         moved to Canada and completed a postgraduate certificate in Computer
         Software &amp; Database Development. Today I&apos;m a{" "}
         <span className="font-medium">Full-Stack Software Engineer</span>{" "}
